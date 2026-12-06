@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/cover.png" alt="2D Graphics Toolkit cover" width="100%" />
+<img src="assets/2D-Graphics-Toolkit-cover-rounded.png" alt="2D Graphics Toolkit cover" width="100%" />
 
 # 2D Graphics Toolkit
 
